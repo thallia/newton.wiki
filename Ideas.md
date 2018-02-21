@@ -10,3 +10,6 @@ That's the basis of it, I want it to be interactive and even like a bot in some 
 
 eventually it'd be cool if it could output graphs
 adding chemistry and biology modules onto it would be the next step after it's "working"
+
+
+I am going to go ahead and document my Physics, Chemistry, and Biology notes here as reference and backup documentation.
