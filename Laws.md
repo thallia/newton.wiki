@@ -1,8 +1,5 @@
-# Laws
-
 ## Physics
-
-### Laws I have learned in my physics class thus far.
+##### The science of matter and energy and of interactions between the two.
 
 #### Newton's Laws of Motion
 
@@ -17,9 +14,6 @@
   
 #### Newton's Law of Universal Gravitation
 + Every particle in the universe attracts every other particle in the universe witha force proportional to the product of the particles' masses and inversely proportional to the square of the distance between the particles. 
-
-#### First Law of Thermodynamics
-+ Energy cannot be created or destroyed, it can only change form.
 
 #### Laws of Momentum Conservation
 + When the sum of the forces working on a system is zero, the total momentum in the system cannot change. 
@@ -45,3 +39,33 @@
 
 #### Faraday's Law of Electromagnetic Induction
 + The electromotive force in a loop of wire is proportional to the rate of change of magnetic flux through the loop.
+
+
+## Chemistry
+##### The science of composition, structure, properties, and reactions of matter, especially of atomic and molecular systems.
+
+#### Law of Mass Conservation
++ In any chemical or physical process, the total mass of everything involved must remain the same.
+
+#### Law of Definite Proportions
++ A given compound will always have the same proportion elements by mass.
+
+#### Law of Multiple Proportions
++ When two elements combine to form different compounds, a fixed amount of one element will combine with the other element so that the ratio of the masses of the other element is a small whole number.
+
+#### Charle's Law
++ At a constant pressure, temperature and volume are directly proportional to one another.
+
+#### Avogadro's Law
++ Equal volumes of all gases at the same temperature and pressure have the same number of molecules (or atoms).
+
+### Thermodynamics
+##### The study of the relationships and conversions between different forms of energy.
+#### First Law of Thermodynamics
++ Energy cannot be created or destroyed, it can only change form.
+
+#### Second Law of Thermodynamics
++ The entropy of the universe can never decrease. It must always stay the same or increase.
+
+
+
