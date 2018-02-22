@@ -4,9 +4,9 @@ A list of definition, mathematical references, and things I mention that may not
 
 
 
-### Physics
+## Physics
 
-### Chemistry
+## Chemistry
 
 **__Matter__**: Anything that has mass and takes up space.
 
@@ -169,7 +169,7 @@ A list of definition, mathematical references, and things I mention that may not
 
 
 
-### Biology
+## Biology
 
 **__Metabolism__**: The sum total of all processes in an organism which convert energy and matter from outside sources and use that energy and matter to sustain the organism's life functions.
 
@@ -337,7 +337,7 @@ A list of definition, mathematical references, and things I mention that may not
 
 
 
-#### Scientific
+## Scientific
 
 **__Unit__**: A quantity that describes the measure being made.
 
