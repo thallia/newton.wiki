@@ -4,5 +4,5 @@ Definitions is the page with *all* the physics, chemistry, and biology terms you
 
 Ideas is my spew page where I document future goals for the project.
 
-Laws is where you can find a list of scientific laws and their descriptions. (equations to come soon)
+Laws is where you can find a list of scientific laws and their descriptions. (equations to come soon!)
 
