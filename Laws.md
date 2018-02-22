@@ -53,6 +53,9 @@
 #### Law of Multiple Proportions
 + When two elements combine to form different compounds, a fixed amount of one element will combine with the other element so that the ratio of the masses of the other element is a small whole number.
 
+#### Boyle's Law
++ At a constant temperature, pressure and volume and inversely proportional to one another.
+
 #### Charle's Law
 + At a constant pressure, temperature and volume are directly proportional to one another.
 
@@ -66,6 +69,9 @@
 
 #### Second Law of Thermodynamics
 + The entropy of the universe can never decrease. It must always stay the same or increase.
+
+#### Le Chatelier's Principle
++ When an equilibrium is stressed, it will shift in a way that relieves the stress and reestablishes equilibrium.
 
 
 
