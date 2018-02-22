@@ -3,9 +3,10 @@ A list of definition, mathematical references, and things I mention that may not
 ## Definitions
 
 
-#### Physics
 
-#### Chemistry
+### Physics
+
+### Chemistry
 
 **__Matter__**: Anything that has mass and takes up space.
 
@@ -77,7 +78,7 @@ A list of definition, mathematical references, and things I mention that may not
 
 **__Single Displacement Reaction__**: A reaction in which one element or ion in a compound is replaced by a different element or ion.
 
-**__ Double Displacement Reaction__**: A reaction in which two elements or ions in two different compounds switch places, each becoming part of the other compound.
+**__Double Displacement Reaction__**: A reaction in which two elements or ions in two different compounds switch places, each becoming part of the other compound.
 
 **__Combustion Reaction__**: The process by which a chemical reacts with oxygen to form one or more products as well as heat and usually light.
 
@@ -191,3 +192,6 @@ A list of definition, mathematical references, and things I mention that may not
 **__Work__**: The application of a force to move an object over a distance.
 
 **__Heat__**: Energy that is exchanged because of a difference in temperature or a change in phase.
+
+
+### Biology
